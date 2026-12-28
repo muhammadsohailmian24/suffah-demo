@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-view="principal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>School portal tour · The Suffah Public School &amp; College</title>
+<link rel="icon" href="./icons/icon-48.png">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<style id="chooser">
+*{box-sizing:border-box}body{margin:0;color:#142e53;background:#f5f8fc;font:16px/1.5 'Segoe UI',Arial,sans-serif}
+main{max-width:860px;margin:auto;padding:clamp(24px,6vh,82px) 22px 42px}
+header{display:flex;align-items:center;gap:14px;font-size:18px;font-weight:650}header img{width:58px;height:58px}
+h1{font:600 clamp(32px,5vw,48px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:40px 0 12px}
+p{margin:0;color:#485f7e}nav{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:30px 0 24px}
+.view{display:block;text-decoration:none;font:inherit;text-align:left;background:white;border:1px solid #d9e4dc;border-radius:16px;width:100%;height:100%;padding:24px;cursor:pointer;color:inherit;box-shadow:0 3px 8px #153a2306;transition:background-color .16s,border-color .16s}
+.view:hover{border-color:#267557;background:#edf6ed}.view:focus-visible,a:focus-visible{outline:3px solid #bc8b20;outline-offset:4px}
+strong,span{display:block}strong{font-size:22px;margin-bottom:6px}span{color:#485f7e;max-width:33ch}small{display:block;font-size:14px;color:#345d98;font-weight:600;margin-bottom:18px}
+nav>div:first-child{grid-column:1/-1}nav>div:first-child span{max-width:none}nav>div:first-child .view{color:white;background:#123663;border-color:#123663}nav>div:first-child .view:hover{background:#0b2b54}nav>div:first-child span{color:#e3f1ea}nav>div:first-child small{color:#f5d588}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;padding:0 2px}a{font-weight:600;color:#164681}
+@media(max-width:590px){nav{grid-template-columns:1fr;gap:12px;margin-top:21px}h1{margin-top:26px}header{font-size:16px}.view{padding:17px 20px}small{margin-bottom:5px}strong{font-size:19px;margin-bottom:3px}span{max-width:100%;font-size:15px}}
+</style>
+<script type="module" src="./tour.js"></script></head>
+<body>
+<main>
+<header><img src="./icons/icon-192.png" alt="">The Suffah Public School &amp; College</header>
+<h1>Explore the school portal</h1>
+<p>Choose a view to explore fictional school records. You can switch views at any time.</p>
+<nav aria-label="Portal views">
+<div><a class="view" href="./?view=principal"><small>School overview</small><strong>Principal dashboard</strong><span>See attendance, fees, admissions, exam dates and academic performance together.</span></a></div>
+<div><a class="view" href="./?view=admin"><small>School operations</small><strong>Administrator</strong><span>Explore student profiles, the document centre, library, staff services and reports.</span></a></div>
+<div><a class="view" href="./?view=teacher"><small>Classroom</small><strong>Teacher</strong><span>Check today’s attendance, lesson timetable and assignments.</span></a></div>
+<div><a class="view" href="./?view=parent"><small>Family</small><strong>Parent</strong><span>Follow two children’s progress, attendance and school fees.</span></a></div>
+<div><a class="view" href="./?view=student"><small>Learning</small><strong>Student</strong><span>View upcoming exams, midterm marks and homework.</span></a></div>
+</nav>
+<footer><p>Read-only demo · Please leave out personal information.</p><a href="./?view=home">Visit the school homepage</a></footer>
+</main>
+</body></html>

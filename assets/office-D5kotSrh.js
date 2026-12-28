@@ -1,0 +1,1 @@
+import{au as r,av as a}from"./index-BKvXjNm-.js";const o=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"Asia/Karachi"}),s=e=>"PKR "+e.toLocaleString("en-PK",{maximumFractionDigits:2});function u(e,t=!0){return r({queryKey:["office",e],queryFn:()=>a("office/"+e),enabled:t,gcTime:0,retry:1})}export{s as r,o as t,u};

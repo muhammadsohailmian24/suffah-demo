@@ -1,0 +1,1 @@
+import{b as r}from"./index-BKvXjNm-.js";async function s(t){const{data:i}=await r.table("timetable").select("classes(id, name), subjects(id, name)").eq("teacher_id",t);return(i||[]).flatMap(({classes:a,subjects:e})=>a&&e?[{classes:a,subjects:e}]:[])}export{s as t};
